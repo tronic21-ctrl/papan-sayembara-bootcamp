@@ -23,6 +23,7 @@ broadcast/
 # OS/editor junk
 .DS_Store
 *.log
+*:Zone.Identifier
 
 # Foundry dependencies (restore via: forge install)
 
